@@ -50,9 +50,9 @@ class _SettingsPageState extends State<SettingsPage> {
                 value: menuItem,
                 hint: Text("clikie"),
                 items: [
-                  DropdownMenuItem(child: Text("other1"), value: "other1"),
-                  DropdownMenuItem(child: Text("other2"), value: "other2"),
-                  DropdownMenuItem(child: Text("other3"), value: "other3"),
+                  DropdownMenuItem(value: "other1", child: Text("other1")),
+                  DropdownMenuItem(value: "other2", child: Text("other2")),
+                  DropdownMenuItem(value: "other3", child: Text("other3")),
                 ],
                 onChanged: (String? value) {
                   setState(() {
@@ -100,7 +100,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   setState(() {
                     isSwitched = value;
                   });
-                  print(isSwitched.toString());
+                  debugPrint(isSwitched.toString());
                 },
               ),
               Slider.adaptive(
@@ -112,7 +112,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   setState(() {
                     sliderValue = value;
                   });
-                  print(sliderValue);
+                  debugPrint(sliderValue.toString());
                 },
               ),
 
@@ -122,7 +122,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   InkWell(
                     splashColor: const Color.fromARGB(255, 54, 212, 244),
                     onTap: () {
-                      print('faultie boxie😗clicked bruh');
+                      debugPrint('faultie boxie😗clicked bruh');
                     },
                     child: Container(
                       height: 100,
@@ -145,9 +145,9 @@ class _SettingsPageState extends State<SettingsPage> {
                       splashColor: const Color.fromARGB(255, 111, 37, 222),
                       borderRadius: BorderRadius.circular(12),
                       onTap: () {
-                        print('boxie😘clicked bruh');
+                        debugPrint('boxie😘clicked bruh');
                       },
-                      child: Container(height: 100, width: 100),
+                      child: SizedBox(height: 100, width: 100),
                     ),
                   ),
                 ],
@@ -156,7 +156,7 @@ class _SettingsPageState extends State<SettingsPage> {
               // fixed one ^
               GestureDetector(
                 onTap: () {
-                  print('giffie clicked bruh');
+                  debugPrint('giffie clicked bruh');
                 },
                 child: Image.asset('assets/images/ezgif.com-effects.gif'),
               ),
@@ -190,7 +190,7 @@ class _SettingsPageState extends State<SettingsPage> {
                 ),
                 child: Text("Open Dialog"),
               ),
-              SizedBox(height: 10.0,),
+              SizedBox(height: 10.0),
               ElevatedButton(
                 onPressed: () {
                   Navigator.push(
@@ -215,7 +215,7 @@ class _SettingsPageState extends State<SettingsPage> {
               OutlinedButton(onPressed: () {}, child: Text("submit👆")),
               CloseButton(),
               IconButton(onPressed: () {}, icon: Icon(Icons.add)),
-              Container(height: 50.0, child: VerticalDivider()),
+              SizedBox(height: 50.0, child: VerticalDivider()),
               BackButton(color: Colors.blue),
             ],
           ),

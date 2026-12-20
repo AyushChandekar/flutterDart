@@ -41,11 +41,11 @@ class WelcomePage extends StatelessWidget {
                       ),
                     );
                   },
-                  child: Text('Get Started'),
                   style: FilledButton.styleFrom(
                     minimumSize: Size(double.infinity, 45.0),
                     backgroundColor: const Color.fromARGB(255, 55, 136, 228),
                   ),
+                  child: Text('Get Started'),
                 ),
                 TextButton(
                   onPressed: () {
@@ -54,15 +54,15 @@ class WelcomePage extends StatelessWidget {
                       context,
                       MaterialPageRoute(
                         builder: (context) {
-                          return LoginPage(title: "Login",);
+                          return LoginPage(title: "Login");
                         },
                       ),
                     );
                   },
-                  child: Text("Login"),
                   style: FilledButton.styleFrom(
                     minimumSize: Size(double.infinity, 45.0),
                   ),
+                  child: Text("Login"),
                 ),
               ],
             ),

@@ -16,11 +16,11 @@ class navbarWidget extends StatelessWidget {
             NavigationDestination(icon: Icon(Icons.person), label: "Profile"),
           ],
           onDestinationSelected: (int value) {
-            selectedPageNotifer.value = value; 
+            selectedPageNotifer.value = value;
           },
           selectedIndex: selectedPage,
         );
       },
     );
-  } 
+  }
 }

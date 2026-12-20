@@ -45,7 +45,8 @@ class ExpandableFlexiblePage extends StatelessWidget {
           //flexible and expanded should be within the column or row widget
           Row(
             children: [
-              Flexible(     //in this section the remaining part is taken by this purple area
+              Flexible(
+                //in this section the remaining part is taken by this purple area
                 child: Container(
                   color: Colors.deepPurpleAccent,
                   height: 20.0,

@@ -10,7 +10,7 @@ void main() {
 
 class MyApp extends StatefulWidget {
   const MyApp({super.key});
-   
+
   @override
   State<MyApp> createState() => _MyAppState();
 }
@@ -18,9 +18,8 @@ class MyApp extends StatefulWidget {
 class _MyAppState extends State<MyApp> {
   @override
   void initState() {
-    // TODO: implement initState
-    initThemeMode();
     super.initState();
+    initThemeMode();
   }
 
   void initThemeMode() async {
@@ -30,7 +29,6 @@ class _MyAppState extends State<MyApp> {
     isDarkModeNotifier.value = repeat ?? false;
   }
 
-  int currIndex = 0;
   @override
   Widget build(BuildContext context) {
     return ValueListenableBuilder(
@@ -38,7 +36,7 @@ class _MyAppState extends State<MyApp> {
       builder: (context, isDarkMode, child) {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
-          theme: ThemeData( 
+          theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(
               seedColor: Colors.purple,
               brightness: isDarkMode ? Brightness.dark : Brightness.light,

@@ -116,7 +116,12 @@ class _MyHomePageState extends State<MyHomePage> {
                   color: const Color.fromARGB(255, 235, 127, 11),
                 ),
                 child: Center(
-                  child: Text("Touch Me", style: TextStyle(color: const Color.fromARGB(255, 200, 255, 0))),
+                  child: Text(
+                    "Touch Me",
+                    style: TextStyle(
+                      color: const Color.fromARGB(255, 200, 255, 0),
+                    ),
+                  ),
                 ),
               ),
               Container(
@@ -133,7 +138,7 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
-        tooltip: 'Increment',
+        tooltip: 'Increment $_counter',
         child: const Icon(Icons.add),
       ),
     );

@@ -17,14 +17,11 @@ class _LoginPageState extends State<LoginPage> {
   String confirmedPassword = "456";
   @override
   void initState() {
-    // TODO: implement initState
-    print("initState");
     super.initState();
   }
 
   @override
   void dispose() {
-    // TODO: implement dispose
     controllerEmail.dispose();
     controllerPassword.dispose();
     super.dispose();
@@ -40,11 +37,13 @@ class _LoginPageState extends State<LoginPage> {
           child: Padding(
             padding: const EdgeInsets.all(10.0),
             child: LayoutBuilder(
-              builder: (context,BoxConstraints constraints) {
+              builder: (context, BoxConstraints constraints) {
                 return FractionallySizedBox(
-                  // widthFactor: constraints.maxWidth > 500 ? 0.5:1.0,  this will also work 
-                  widthFactor: widthScreen > 500 ? 0.5:1.0, //this is another way to do same thing
-                  
+                  // widthFactor: constraints.maxWidth > 500 ? 0.5:1.0,  this will also work
+                  widthFactor: widthScreen > 500
+                      ? 0.5
+                      : 1.0, //this is another way to do same thing
+
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
@@ -75,7 +74,6 @@ class _LoginPageState extends State<LoginPage> {
                         onPressed: () {
                           onLoginPressed();
                         },
-                        child: Text(widget.title),
                         style: FilledButton.styleFrom(
                           minimumSize: Size(double.infinity, 45.0),
                           backgroundColor: const Color.fromARGB(
@@ -85,6 +83,7 @@ class _LoginPageState extends State<LoginPage> {
                             228,
                           ),
                         ),
+                        child: Text(widget.title),
                       ),
                       SizedBox(height: 50.0),
                     ],

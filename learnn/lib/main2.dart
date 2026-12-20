@@ -96,25 +96,29 @@ class _MyHomePageState extends State<MyHomePage> {
         // Here we take the value from the MyHomePage object that was created by
         // the App.build method, and use it to set our appbar title.
         title: Text(widget.title),
-        leading: Icon(Icons.accessibility_new,color:Color.fromARGB(255, 244, 208, 67))
+        leading: Icon(
+          Icons.accessibility_new,
+          color: Color.fromARGB(255, 244, 208, 67),
+        ),
       ),
-      body: Container(
-        child: Stack(
-          children: [
-            SizedBox(height: 300,child:Center(child: Text("This is the text"))),
-            ListTile(leading:Icon(Icons.zoom_in_map_rounded,size: 25.0,),tileColor: const Color.fromARGB(255, 191, 128, 11),title: Text("this is listTile"),
+      body: Stack(
+        children: [
+          SizedBox(height: 300, child: Center(child: Text("This is the text"))),
+          ListTile(
+            leading: Icon(Icons.zoom_in_map_rounded, size: 25.0),
+            tileColor: const Color.fromARGB(255, 191, 128, 11),
+            title: Text("this is listTile"),
             trailing: Text("trailing"),
             onTap: () {
-              print('Tapped!');
+              debugPrint('Tapped!');
             },
-            )
-          ],
-        ),
+          ),
+        ],
       ),
 
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
-        tooltip: 'Increment',
+        tooltip: 'Increment $_counter',
         child: const Icon(Icons.add),
       ),
     );

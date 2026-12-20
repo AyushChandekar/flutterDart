@@ -23,7 +23,8 @@ class ProfilePage extends StatelessWidget {
           ListTile(
             title: Text("Logout"),
             onTap: () {
-              selectedPageNotifer.value = 0;  //this will make sure, after logout relogin should redirect to the page 0 not on which the logout btn is present
+              selectedPageNotifer.value =
+                  0; //this will make sure, after logout relogin should redirect to the page 0 not on which the logout btn is present
               Navigator.pushReplacement(
                 //here instead of push we can also use pushreplacement which actually replaces the page instead of stacking it.
                 context,

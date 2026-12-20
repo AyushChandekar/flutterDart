@@ -17,7 +17,7 @@ class CoursePage extends StatefulWidget {
 class _CoursePageState extends State<CoursePage> {
   // late Activity
   // activity; //late means latter we will set this value and null for now
-  
+
   bool isfirst = false;
   @override
   void initState() {
@@ -54,13 +54,19 @@ class _CoursePageState extends State<CoursePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Random Activity Viewer"), actions: [
-        IconButton(onPressed: () {
-          setState(() {
-            isfirst = !isfirst;
-          });
-        }, icon: Icon(Icons.switch_access_shortcut_add_rounded))
-      ]),
+      appBar: AppBar(
+        title: Text("Random Activity Viewer"),
+        actions: [
+          IconButton(
+            onPressed: () {
+              setState(() {
+                isfirst = !isfirst;
+              });
+            },
+            icon: Icon(Icons.switch_access_shortcut_add_rounded),
+          ),
+        ],
+      ),
       body: FutureBuilder(
         future: getData(),
         builder: (context, AsyncSnapshot snapshot) {

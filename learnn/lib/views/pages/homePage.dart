@@ -20,9 +20,9 @@ class homePage extends StatelessWidget {
       child: SingleChildScrollView(
         child: Column(
           children: [
-            SizedBox(height: 10.0,),
-            heroWidget(title: "Homie",nextPage:CoursePage()),
-            SizedBox(height: 10.0,),
+            SizedBox(height: 10.0),
+            heroWidget(title: "Homie", nextPage: CoursePage()),
+            SizedBox(height: 10.0),
             ContainerWidget(
               title: "Basic Layout",
               description: "this is a description",
