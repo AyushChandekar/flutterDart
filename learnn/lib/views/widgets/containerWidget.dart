@@ -23,10 +23,7 @@ class ContainerWidget extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(title, style: KTextStyle.boldRedTitle),
-              Text(
-                 description,
-                style: KTextStyle.descriptionText,
-              ),
+              Text(description, style: KTextStyle.descriptionText),
             ],
           ),
         ),

@@ -37,21 +37,21 @@ class MyApp extends StatelessWidget {
           children: [
             FloatingActionButton(
               onPressed: () {
-                print('kasak');
+                debugPrint('kasak');
               },
               child: Icon(Icons.add),
             ),
             SizedBox(height: 10.0),
             FloatingActionButton(
               onPressed: () {
-                print('love');
+                debugPrint('love');
               },
               child: Icon(Icons.add),
             ),
             SizedBox(height: 10.0),
             FloatingActionButton(
               onPressed: () {
-                print('ayush');
+                debugPrint('ayush');
               },
               child: Icon(Icons.add),
             ),

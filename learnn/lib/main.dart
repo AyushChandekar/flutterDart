@@ -4,7 +4,7 @@ void main() {
   runApp(const MyApp());
 }
 
-String title ='Flutter Mapp';
+String title = 'Flutter Mapp';
 //stateless
 //material app  -this is theme of the app
 //scaffold      - this is the skeleton of the app

@@ -96,7 +96,10 @@ class _MyHomePageState extends State<MyHomePage> {
         // Here we take the value from the MyHomePage object that was created by
         // the App.build method, and use it to set our appbar title.
         title: Text(widget.title),
-        leading: Icon(Icons.accessibility_new,color:Color.fromARGB(255, 255, 0, 89))
+        leading: Icon(
+          Icons.accessibility_new,
+          color: Color.fromARGB(255, 255, 0, 89),
+        ),
       ),
       body: Wrap(
         children: [
@@ -115,7 +118,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
-        tooltip: 'Increment',
+        tooltip: 'Increment $_counter',
         child: const Icon(Icons.add),
       ),
     );

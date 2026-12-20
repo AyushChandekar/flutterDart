@@ -21,23 +21,21 @@ class MyApp extends StatelessWidget {
           brightness: Brightness.dark,
         ),
       ),
-      home: myHomePage(),
+      home: MyHomePage(),
     );
   }
 }
 
-class myHomePage extends StatefulWidget {
-  const myHomePage({super.key});
+class MyHomePage extends StatefulWidget {
+  const MyHomePage({super.key});
 
   @override
-  State<myHomePage> createState() => _myHomePageState();
+  State<MyHomePage> createState() => _MyHomePageState();
 }
 
-class _myHomePageState extends State<myHomePage> {
-  //here
-  @override
-  //here
+class _MyHomePageState extends State<MyHomePage> {
   int currIndex = 0;
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text('meal'), centerTitle: true),
